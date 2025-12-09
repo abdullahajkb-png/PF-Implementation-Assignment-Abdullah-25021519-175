@@ -1,0 +1,5 @@
+name=input()
+age=input()
+height=input()
+gender=input()
+print(name,age,height,gender)
